@@ -8236,3 +8236,8 @@ yieldmo.com, 2719019867620450718, RESELLER
 zetaglobal.net, 546, RESELLER
 cas.ai, c2bd3807-a9ef-476c-8491-ea4abe846ba8, DIRECT
 cas.ai, 22d53ea1-661a-4ce3-a1d5-66930b904d8f, DIRECT
+essentiads.com, 32d9f147, RESELLER
+toponad.com,16aeaeeab92738,RESELLER,1d49fe424a1a456d
+adplify.ai,792996,RESELLER
+toponad.com,16aeaeeab92738,DIRECT,1d49fe424a1a456d
+media.net,8CU47UKG7,RESELLER
